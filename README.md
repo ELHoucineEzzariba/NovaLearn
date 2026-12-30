@@ -6,6 +6,14 @@ eurem bestehenden Logo extrahiert, (2) ein Lucide-Icon-System für die im Plan
 spezifizierten Datentypen (Relevanz, Fortschritts-Ampel, Fragetypen, KI-Bewertung).
 
 
+## Demo
+
+https://novalearn-app.pages.dev läuft ohne Konto, Server und KI-Schlüssel. Der Code dafür liegt in `demo/`: Das PDF wird im Browser gelesen, eine Stichwortsuche (BM25) findet den passenden Satz, und die Seite wird mit der angestrichenen Stelle gezeigt. Die volle Version in `src/` formuliert die Antworten mit Gemini.
+
+```bash
+cd demo && npm install && npm run dev
+```
+
 ## Tests & CI
 
 ```bash
